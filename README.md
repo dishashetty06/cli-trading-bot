@@ -41,7 +41,7 @@ BINANCE_API_KEY=your_testnet_api_key_here
 BINANCE_API_SECRET=your_testnet_secret_key_here
 ```
 
-🚀 How to Run Examples
+### 🚀 How to Run Examples
 The CLI provides an interactive confirmation menu before executing any trades to prevent accidental submissions. Run the following commands from the root directory:
 
 1. MARKET Order
@@ -66,5 +66,5 @@ python cli.py limit --symbol BTCUSDT --side SELL --quantity 0.01 --price 95000.0
 python cli.py stop-market --symbol BTCUSDT --side SELL --quantity 0.01 --stop-price 50000.00
 ```
 
-📜 Logs & Auditing
+### 📜 Logs & Auditing
 All network interactions, including beautifully formatted API success messages and parsed error codes, are automatically written to a rotating bot.log file in the root directory. Raw HMAC signatures and secrets are explicitly redacted from all logging outputs to maintain security.
