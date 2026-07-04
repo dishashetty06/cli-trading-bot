@@ -1,0 +1,9 @@
+2026-07-04 15:48:23,169 | INFO     | bot.orders | Placing MARKET order: BUY BTCUSDT qty=0.01
+2026-07-04 15:48:23,173 | INFO     | bot.client | Sending POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1783160303170, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-04 15:48:25,515 | INFO     | bot.client | Request succeeded: POST /fapi/v1/order -> HTTP 200
+2026-07-04 15:49:13,308 | INFO     | bot.orders | Placing LIMIT order: SELL BTCUSDT qty=0.01 price=60000.0 tif=GTC
+2026-07-04 15:49:13,309 | INFO     | bot.client | Sending POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 60000.0, 'timeInForce': 'GTC', 'timestamp': 1783160353309, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-04 15:49:14,112 | INFO     | bot.client | Request succeeded: POST /fapi/v1/order -> HTTP 200
+2026-07-04 15:49:43,596 | INFO     | bot.orders | Placing STOP_MARKET order: SELL BTCUSDT qty=0.01 stopPrice=50000.0
+2026-07-04 15:49:43,597 | INFO     | bot.client | Sending POST /fapi/v1/algoOrder | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'algoType': 'CONDITIONAL', 'quantity': 0.01, 'triggerPrice': 50000.0, 'timestamp': 1783160383597, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-04 15:49:44,460 | INFO     | bot.client | Request succeeded: POST /fapi/v1/algoOrder -> HTTP 200
